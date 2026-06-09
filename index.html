@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 1 - Project Scheduling & WBS</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#eef2f7;
+    color:#333;
+}
+
+.slide{
+    width:100vw;
+    height:100vh;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    page-break-after:always;
+    background:white;
+    border-bottom:8px solid #1e3a8a;
+}
+
+.slide:nth-child(even){
+    background:#f8fafc;
+}
+
+h1{
+    color:#1e3a8a;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#1e40af;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+h3{
+    color:#2563eb;
+    margin-bottom:12px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:30px;
+}
+
+li{
+    font-size:20px;
+    line-height:1.7;
+    margin-bottom:8px;
+}
+
+.highlight{
+    background:#dbeafe;
+    padding:20px;
+    border-left:6px solid #2563eb;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    margin-top:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#1e3a8a;
+    color:white;
+    padding:12px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:left;
+}
+
+.footer{
+    position:absolute;
+    bottom:20px;
+    right:40px;
+    color:#64748b;
+    font-size:16px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Slide 1 -->
+<section class="slide">
+    <h1>UNIT 5: PROJECT SCHEDULING, NETWORK ANALYSIS & CONTROL</h1>
+    <h2>Day 1: Introduction to Project Scheduling & Work Breakdown Structure (WBS)</h2>
+
+    <div class="highlight">
+        <p>
+            This session introduces the fundamental concepts of Project Scheduling,
+            Network Design, Work Breakdown Structure (WBS), and Activity Identification.
+            These concepts form the foundation for project planning and control.
+        </p>
+    </div>
+
+    <div class="footer">Slide 1</div>
+</section>
+
+<!-- Slide 2 -->
+<section class="slide">
+    <h2>What is a Project?</h2>
+
+    <p>
+        A project is a temporary endeavor undertaken to create a unique product,
+        service, or result. Unlike routine operations, projects have a defined
+        beginning and end, specific objectives, limited resources, and measurable outcomes.
+    </p>
+
+    <div class="box">
+        <h3>Examples of Projects</h3>
+        <ul>
+            <li>Construction of a bridge</li>
+            <li>Development of a software application</li>
+            <li>Launching a new product</li>
+            <li>Organizing a national conference</li>
+            <li>Implementation of an ERP system</li>
+        </ul>
+    </div>
+
+    <div class="footer">Slide 2</div>
+</section>
+
+<!-- Slide 3 -->
+<section class="slide">
+    <h2>What is Project Scheduling?</h2>
+
+    <p>
+        Project Scheduling is the process of organizing project activities,
+        allocating resources, estimating durations, and determining the sequence
+        in which activities must be performed to achieve project objectives within
+        the specified time frame.
+    </p>
+
+    <div class="box">
+        <h3>Objectives of Scheduling</h3>
+        <ul>
+            <li>Ensure timely completion of projects.</li>
+            <li>Optimize resource utilization.</li>
+            <li>Identify dependencies among activities.</li>
+            <li>Facilitate monitoring and control.</li>
+            <li>Reduce delays and project risks.</li>
+        </ul>
+    </div>
+
+    <div class="footer">Slide 3</div>
+</section>
+
+<!-- Slide 4 -->
+<section class="slide">
+    <h2>Steps in Project Scheduling</h2>
+
+    <table>
+        <tr>
+            <th>Step</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Define project objectives and deliverables.</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Identify project activities.</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Estimate activity durations.</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Determine activity sequence and dependencies.</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Allocate resources.</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Create project schedule.</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Monitor and update progress.</td>
+        </tr>
+    </table>
+
+    <div class="footer">Slide 4</div>
+</section>
+
+<!-- Slide 5 -->
+<section class="slide">
+    <h2>Network Design in Project Management</h2>
+
+    <p>
+        Network Design refers to the graphical representation of project activities
+        and their relationships. It helps managers understand the sequence of work
+        and identify critical activities affecting project completion.
+    </p>
+
+    <div class="box">
+        <h3>Benefits of Network Design</h3>
+        <ul>
+            <li>Visual representation of workflow.</li>
+            <li>Improved planning and coordination.</li>
+            <li>Identification of critical activities.</li>
+            <li>Efficient allocation of resources.</li>
+            <li>Better project control and monitoring.</li>
+        </ul>
+    </div>
+
+    <div class="footer">Slide 5</div>
+</section>
+
+<!-- Slide 6 -->
+<section class="slide">
+    <h2>Work Breakdown Structure (WBS)</h2>
+
+    <p>
+        Work Breakdown Structure (WBS) is a hierarchical decomposition of the total
+        project scope into smaller, manageable components called work packages.
+    </p>
+
+    <div class="highlight">
+        WBS breaks a large project into smaller tasks, making planning,
+        scheduling, budgeting, and control easier.
+    </div>
+
+    <div class="footer">Slide 6</div>
+</section>
+
+<!-- Slide 7 -->
+<section class="slide">
+    <h2>Importance of WBS</h2>
+
+    <ul>
+        <li>Defines total project scope clearly.</li>
+        <li>Facilitates task assignment.</li>
+        <li>Improves communication among stakeholders.</li>
+        <li>Supports budgeting and cost estimation.</li>
+        <li>Helps in scheduling and risk management.</li>
+        <li>Provides a basis for performance measurement.</li>
+    </ul>
+
+    <div class="box">
+        <h3>Key Principle</h3>
+        <p>
+            Every task in the project should be represented somewhere
+            within the Work Breakdown Structure.
+        </p>
+    </div>
+
+    <div class="footer">Slide 7</div>
+</section>
+
+<!-- Slide 8 -->
+<section class="slide">
+    <h2>Example of Work Breakdown Structure</h2>
+
+    <div class="box">
+<pre style="font-size:20px; line-height:1.7;">
+College Event Organization
+│
+├── Planning
+│   ├── Budget Preparation
+│   ├── Venue Selection
+│
+├── Logistics
+│   ├── Seating Arrangement
+│   ├── Sound System
+│
+├── Promotion
+│   ├── Posters
+│   ├── Social Media Marketing
+│
+└── Execution
+    ├── Registration
+    ├── Event Management
+</pre>
+    </div>
+
+    <p>
+        Each level provides greater detail, enabling effective planning
+        and management of project activities.
+    </p>
+
+    <div class="footer">Slide 8</div>
+</section>
+
+<!-- Slide 9 -->
+<section class="slide">
+    <h2>Identifying Activities and Milestones</h2>
+
+    <h3>Activity</h3>
+    <p>
+        A task that consumes time and resources and contributes toward project completion.
+    </p>
+
+    <h3>Milestone</h3>
+    <p>
+        A significant event or achievement that indicates progress but does not consume resources.
+    </p>
+
+    <div class="box">
+        <h3>Examples</h3>
+        <ul>
+            <li>Activity: Designing a website.</li>
+            <li>Activity: Testing software.</li>
+            <li>Milestone: Design approved.</li>
+            <li>Milestone: Project completion.</li>
+        </ul>
+    </div>
+
+    <div class="footer">Slide 9</div>
+</section>
+
+<!-- Slide 10 -->
+<section class="slide">
+    <h2>Summary & Classroom Exercise</h2>
+
+    <div class="box">
+        <h3>Key Concepts Learned</h3>
+        <ul>
+            <li>Meaning of Projects</li>
+            <li>Project Scheduling</li>
+            <li>Steps in Project Scheduling</li>
+            <li>Network Design</li>
+            <li>Work Breakdown Structure (WBS)</li>
+            <li>Importance of WBS</li>
+            <li>Activity and Milestone Identification</li>
+        </ul>
+    </div>
+
+    <div class="highlight">
+        <strong>Exercise:</strong><br>
+        Prepare a Work Breakdown Structure for organizing a college seminar.
+        Identify at least 10 activities and 3 milestones.
+    </div>
+
+    <div class="footer">Slide 10</div>
+</section>
+
+</body>
+</html>
